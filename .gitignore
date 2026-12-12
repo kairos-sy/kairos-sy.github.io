@@ -1,0 +1,9 @@
+# أدوات النظام والمحرّر
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+
+# ملفات شخصية لا تُنشر أبداً
+*.pdf
+*.docx

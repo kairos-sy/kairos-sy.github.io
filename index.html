@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>كايروس | Kairos — أنظمة إدارة المخزون والمستودعات وتطبيقات الويب والموبايل</title>
+  <meta name="description" content="كايروس | Kairos شركة برمجيات بخبرة تتجاوز 5 سنوات: أنظمة جاهزة لإدارة المستودعات ومحلات الألبسة والأدوات المنزلية، ومنصات ويب وتطبيقات موبايل متكاملة. اطلب نسخة تجريبية عبر واتساب." />
+  <meta name="theme-color" content="#08132D" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="canonical" href="https://kairos-sy.github.io/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:site_name" content="كايروس | Kairos" />
+  <meta property="og:title" content="كايروس | Kairos — اللحظة المناسبة لنمو أعمالك الرقمي" />
+  <meta property="og:description" content="أنظمة جاهزة لإدارة المستودعات ومحلات الألبسة والأدوات المنزلية: منع الهدر، ضبط الجرد، وتقارير فورية. اطلب Demo عبر واتساب." />
+  <meta property="og:url" content="https://kairos-sy.github.io/" />
+  <meta property="og:image" content="https://kairos-sy.github.io/images/brand/og-kairos.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="شعار كايروس: اللحظة المناسبة لنمو أعمالك الرقمي" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="images/brand/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="images/brand/icon-192.png" />
+  <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png" />
+
+  <link rel="preload" href="assets/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/plex-arabic-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Kairos",
+    "alternateName": "كايروس",
+    "url": "https://kairos-sy.github.io/",
+    "logo": "https://kairos-sy.github.io/images/brand/kairos-logo.png",
+    "slogan": "اللحظة المناسبة لنمو أعمالك الرقمي",
+    "address": { "@type": "PostalAddress", "addressLocality": "دمشق", "addressCountry": "SY" },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+963985414993",
+      "contactType": "sales",
+      "availableLanguage": ["Arabic", "English"]
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ===================== الهيدر ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#hero" class="brand" aria-label="كايروس | Kairos — العودة للأعلى">
+        <img src="images/brand/kairos-logo-320.webp" srcset="images/brand/kairos-logo-320.webp 320w, images/brand/kairos-logo-640.webp 640w" sizes="96px" width="320" height="149" alt="كايروس" />
+        <span class="brand-latin">KAIROS</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+        <a href="#hero" data-section="hero">الرئيسية</a>
+        <a href="#systems" data-section="systems">أنظمتنا</a>
+        <a href="#about" data-section="about">من نحن</a>
+        <a href="#work" data-section="work">أعمالنا</a>
+        <a href="#stack" data-section="stack">التقنيات</a>
+        <a href="#contact" data-section="contact">تواصل</a>
+      </nav>
+
+      <a class="btn btn-gold btn-sm header-cta" href="https://wa.me/963985414993" data-wa="مرحباً كايروس 👋 أرغب بطلب نسخة تجريبية (Demo) من أنظمتكم." target="_blank" rel="noopener">
+        <span>اطلب Demo</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ===================== شريط الموبايل السفلي ===================== -->
+  <nav class="mobile-dock" aria-label="التنقل السريع">
+    <a href="#hero" data-section="hero">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10" /></svg>
+      <span>الرئيسية</span>
+    </a>
+    <a href="#systems" data-section="systems">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></svg>
+      <span>أنظمتنا</span>
+    </a>
+    <a href="https://wa.me/963985414993" class="dock-wa" data-wa="مرحباً كايروس 👋 لدي استفسار عن أنظمتكم." target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب">
+      <span class="dock-wa-btn">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.5A8.4 8.4 0 1 1 20.5 11.6z" /><path d="M9.2 8.4c.3-.3.7-.3.9 0l.9 1.3c.2.3.1.6-.1.9l-.4.4a5.6 5.6 0 0 0 2.5 2.5l.4-.4c.3-.2.6-.3.9-.1l1.3.9c.3.2.3.6 0 .9l-.5.5c-.6.6-1.6.8-2.4.4a8.2 8.2 0 0 1-3.9-3.9c-.4-.8-.2-1.8.4-2.4z" /></svg>
+      </span>
+      <span>واتساب</span>
+    </a>
+    <a href="#work" data-section="work">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2" /><path d="M3 8h18M8 21h8" /></svg>
+      <span>أعمالنا</span>
+    </a>
+    <a href="#contact" data-section="contact">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z" /></svg>
+      <span>تواصل</span>
+    </a>
+  </nav>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="status-pill"><span class="pulse" aria-hidden="true"></span>شركة برمجيات · خبرة تتجاوز 5 سنوات</p>
+
+          <h1 class="hero-title">
+            اللحظة المناسبة
+            <span class="gold-text">لنمو أعمالك الرقمي</span>
+          </h1>
+
+          <p class="hero-lead">
+            نحن في <strong>كايروس</strong> نبني <strong>أنظمة إدارية وتجارية</strong> وتطبيقات ويب وموبايل متكاملة
+            <bdi class="en" dir="ltr">(Full-Stack Solutions)</bdi>، بخبرة برمجية تتجاوز 5 سنوات.
+            أنظمتنا <mark>تمنع الهدر، وتضبط الجرد، وتضع تقاريرك أمامك لحظة بلحظة.</mark>
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-gold btn-lg" href="https://wa.me/963985414993" data-wa="مرحباً كايروس 👋 أرغب بطلب نسخة تجريبية (Demo) من أنظمتكم." target="_blank" rel="noopener">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2" /><path d="M10 8.5v5l4-2.5-4-2.5zM8 21h8M12 17v4" /></svg>
+              <span>اطلب نسخة تجريبية (Demo)</span>
+            </a>
+            <a class="btn btn-wa btn-lg" href="https://wa.me/963985414993" data-wa="مرحباً كايروس 👋 لدي استفسار عن خدماتكم." target="_blank" rel="noopener">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.5A8.4 8.4 0 1 1 20.5 11.6z" /><path d="M9.2 8.4c.3-.3.7-.3.9 0l.9 1.3c.2.3.1.6-.1.9l-.4.4a5.6 5.6 0 0 0 2.5 2.5l.4-.4c.3-.2.6-.3.9-.1l1.3.9c.3.2.3.6 0 .9l-.5.5c-.6.6-1.6.8-2.4.4a8.2 8.2 0 0 1-3.9-3.9c-.4-.8-.2-1.8.4-2.4z" /></svg>
+              <span>تواصل معنا عبر واتساب</span>
+              <bdi class="phone" dir="ltr">0985414993</bdi>
+            </a>
+          </div>
+
+          <ul class="hero-stats">
+            <li class="stat">
+              <span class="stat-num"><span data-count="5">5</span><span class="gold-text">+</span></span>
+              <span class="stat-label">سنوات خبرة برمجية</span>
+            </li>
+            <li class="stat">
+              <span class="stat-num"><span data-count="3">3</span></span>
+              <span class="stat-label">أنظمة جاهزة للتشغيل</span>
+            </li>
+            <li class="stat">
+              <span class="stat-num"><span data-count="12">12</span><span class="gold-text">+</span></span>
+              <span class="stat-label">نظاماً ومشروعاً منجزاً</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="halo">
+            <span class="halo-ring"></span>
+            <span class="halo-orbit"><span class="halo-dot"></span></span>
+            <img class="halo-logo" src="images/brand/kairos-logo-640.webp" width="640" height="298" alt="" />
+          </div>
+
+          <div class="bubble bubble-a">
+            <span class="bubble-icon warn"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l9.5 16.5h-19L12 3zM12 10v4M12 17.3h.01" /></svg></span>
+            <span><strong>تنبيه مخزون</strong><small>مقاس M · كحلي قارب على النفاد</small></span>
+          </div>
+          <div class="bubble bubble-b">
+            <span class="bubble-icon ok"><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>
+            <span><strong>اكتمل الجرد</strong><small>المستودع الرئيسي · مطابق</small></span>
+          </div>
+          <div class="bubble bubble-c">
+            <span class="bubble-icon info"><svg class="i" viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-6M21 20H3" /></svg></span>
+            <span><strong>تقرير اليوم جاهز</strong><small>المبيعات والأرباح لحظة بلحظة</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Flutter</span><span>Dart</span><span>Firebase</span><span>REST API</span><span>Linux VPS</span><span>JavaScript</span><span>SQLite</span><span>Git</span><span>Bagisto</span>
+        <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Flutter</span><span>Dart</span><span>Firebase</span><span>REST API</span><span>Linux VPS</span><span>JavaScript</span><span>SQLite</span><span>Git</span><span>Bagisto</span>
+      </div>
+    </div>
+
+    <!-- ===================== أنظمتنا الجاهزة ===================== -->
+    <section class="section" id="systems">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-num">01</span>أنظمتنا الجاهزة</span>
+          <h2 class="section-title">أنظمة جاهزة <span class="gold-text">تُشغّل عملك من اليوم الأول</span></h2>
+          <p class="section-lead">ثلاثة أنظمة صمّمناها لمشاكل يعيشها التاجر وصاحب العمل كل يوم: بضاعة تضيع دون أثر، وجرد لا يطابق، وأرقام تصل متأخرة.</p>
+        </div>
+
+        <ul class="pillars">
+          <li class="pillar" data-reveal>
+            <span class="pillar-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z" /><path d="M9 12l2 2 4-4" /></svg></span>
+            <div>
+              <h3>منع الهدر</h3>
+              <p>كل قطعة تدخل أو تخرج موثّقة بسند واسم المستخدم ووقته؛ لا بضاعة تختفي بلا أثر.</p>
+            </div>
+          </li>
+          <li class="pillar" data-reveal>
+            <span class="pillar-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9zM7 5.5H5V21h14V5.5h-2" /><path d="M9 13.5l2 2 4-4" /></svg></span>
+            <div>
+              <h3>ضبط الجرد</h3>
+              <p>جرد دوري سريع بالباركود يكشف الفروقات فوراً، بدل أن تكتشفها في آخر السنة.</p>
+            </div>
+          </li>
+          <li class="pillar" data-reveal>
+            <span class="pillar-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11M10 20V5M16 20v-6M21 20H3" /></svg></span>
+            <div>
+              <h3>تقارير فورية</h3>
+              <p>مبيعاتك ومخزونك وأرباحك أمامك لحظة بلحظة، ومن أي جهاز.</p>
+            </div>
+          </li>
+        </ul>
+
+        <!-- ===== المنتج 1: المستودعات ===== -->
+        <article class="product" id="system-warehouse" data-reveal>
+          <header class="product-head">
+            <span class="product-num">01</span>
+            <span class="product-kicker">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l9-5 9 5v12M7 21v-7h10v7M7 17.5h10" /></svg>
+              للمستودعات والموزّعين
+            </span>
+            <h3 class="product-title">نظام إدارة المستودعات المتكامل</h3>
+            <p class="product-tagline">اعرف أين كل قطعة… في كل لحظة.</p>
+            <p class="product-problem"><strong>المشكلة:</strong> بضاعة تُسحب دون تسجيل، ومواقع رفوف لا يعرفها إلا شخص واحد، وجرد سنوي يكشف العجز بعد فوات الأوان.</p>
+          </header>
+
+          <div class="product-visual">
+            <div class="mock mock-window">
+              <div class="mock-bar"><i></i><i></i><i></i><span>المستودع الرئيسي · لوحة الحركة</span><em>معاينة توضيحية</em></div>
+              <div class="mock-body">
+                <div class="kpis">
+                  <div class="kpi"><small>الأصناف</small><b>1,284</b></div>
+                  <div class="kpi warn"><small>تحت الحد الأدنى</small><b>7</b></div>
+                  <div class="kpi"><small>حركات اليوم</small><b>46</b></div>
+                </div>
+                <div class="mv-list">
+                  <div class="mv"><span class="tag in">إدخال</span><span class="mv-name">كابلات نحاسية 2.5 مم<small>ممر B · رف 3 · سند 1042</small></span><b class="pos">+120</b></div>
+                  <div class="mv"><span class="tag out">إخراج</span><span class="mv-name">دهان أبيض 4 لتر<small>ممر A · رف 1 · سند 1043</small></span><b class="neg">−36</b></div>
+                  <div class="mv"><span class="tag tr">تحويل</span><span class="mv-name">براغي M8<small>الرئيسي ← فرع المزة</small></span><b>500</b></div>
+                </div>
+                <div class="mock-alert">
+                  <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 16.5h-19L12 3zM12 10v4M12 17.3h.01" /></svg>
+                  7 أصناف وصلت للحد الأدنى · <u>أنشئ طلب شراء</u>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-body">
+            <ul class="features">
+              <li>سندات إدخال وإخراج وتحويل بين المستودعات والفروع</li>
+              <li>موقع دقيق لكل صنف: الممر والرف والخانة</li>
+              <li>تنبيهات الحد الأدنى قبل نفاد البضاعة</li>
+              <li>جرد دوري ومطابقة فورية للفروقات</li>
+              <li>صلاحيات لكل أمين مستودع وسجل كامل لكل حركة</li>
+              <li>تقارير الأصناف الراكدة والأكثر حركة وقيمة المخزون</li>
+            </ul>
+            <p class="fit"><span>مناسب لـ:</span> مستودعات الجملة · الموزّعين · المصانع والورش</p>
+            <a class="btn btn-gold" href="https://wa.me/963985414993" data-wa="مرحباً كايروس 👋 أرغب بطلب نسخة تجريبية (Demo) لنظام إدارة المستودعات المتكامل." target="_blank" rel="noopener">
+              <span>اطلب Demo لنظام المستودعات</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 5l-7 7 7 7" /></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- ===== المنتج 2: الألبسة ===== -->
+        <article class="product is-flipped" id="system-fashion" data-reveal>
+          <header class="product-head">
+            <span class="product-num">02</span>
+            <span class="product-kicker">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3L3 6l2 5 3-1v11h8V10l3 1 2-5-5-3a4 4 0 0 1-8 0z" /></svg>
+              لمحلات الألبسة والأحذية
+            </span>
+            <h3 class="product-title">نظام إدارة مخزون ومحلات الألبسة</h3>
+            <p class="product-tagline">كل موديل، بكل مقاس، بكل لون… محسوب.</p>
+            <p class="product-problem"><strong>المشكلة:</strong> زبون يطلب مقاس M باللون الكحلي، والجواب «لحظة، أشوف بالمستودع». مقاسات تتكدّس وأخرى تنفد دون أن تنتبه.</p>
+          </header>
+
+          <div class="product-visual">
+            <div class="mock mock-window">
+              <div class="mock-bar"><i></i><i></i><i></i><span>قميص كتان رجالي · موديل 2041</span><em>معاينة توضيحية</em></div>
+              <div class="mock-body">
+                <div class="matrix" role="img" aria-label="مثال لجدول الكميات حسب المقاس واللون">
+                  <span class="mx-h"></span><span class="mx-h">S</span><span class="mx-h">M</span><span class="mx-h">L</span><span class="mx-h">XL</span>
+                  <span class="mx-c"><i style="--sw:#f3f1ea"></i>أبيض</span><span>12</span><span>9</span><span>14</span><span>6</span>
+                  <span class="mx-c"><i style="--sw:#1d2f5a"></i>كحلي</span><span>7</span><span class="low">2</span><span class="zero">نفد</span><span>5</span>
+                  <span class="mx-c"><i style="--sw:#d8c2a0"></i>بيج</span><span>4</span><span>11</span><span>8</span><span class="low">1</span>
+                  <span class="mx-c"><i style="--sw:#5d6b45"></i>زيتي</span><span>3</span><span>6</span><span>9</span><span>4</span>
+                </div>
+                <div class="mx-foot">
+                  <span><b class="dot-low"></b>كمية منخفضة</span>
+                  <span><b class="dot-zero"></b>نفد</span>
+                  <span class="mx-best">الأكثر مبيعاً: <strong>كحلي · M</strong></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-body">
+            <ul class="features">
+              <li>مصفوفة المقاسات × الألوان لكل موديل في شاشة واحدة</li>
+              <li>باركود مستقل لكل موديل ومقاس ولون</li>
+              <li>نقطة بيع سريعة مع المرتجعات والاستبدال</li>
+              <li>تنبيه عند نفاد مقاس أو لون محدد قبل أن يخسرك زبوناً</li>
+              <li>تقارير الأكثر مبيعاً حسب الموديل والمقاس واللون</li>
+              <li>إدارة عدة فروع ونقل البضاعة بينها</li>
+            </ul>
+            <p class="fit"><span>مناسب لـ:</span> محلات الألبسة · البوتيكات · الأحذية والإكسسوارات</p>
+            <a class="btn btn-gold" href="https://wa.me/963985414993" data-wa="مرحباً كايروس 👋 أرغب بطلب نسخة تجريبية (Demo) لنظام إدارة مخزون ومحلات الألبسة." target="_blank" rel="noopener">
+              <span>اطلب Demo لنظام الألبسة</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 5l-7 7 7 7" /></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- ===== المنتج 3: الأدوات المنزلية ===== -->
+        <article class="product" id="system-home" data-reveal>
+          <header class="product-head">
+            <span class="product-num">03</span>
+            <span class="product-kicker">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6v12M7 6v12M10.5 6v12M14 6v12M17 6v12M20 6v12" /></svg>
+              لمحلات الأدوات المنزلية والقطع
+            </span>
+            <h3 class="product-title">نظام إدارة مخزون القطع والأدوات المنزلية</h3>
+            <p class="product-tagline">آلاف الأصناف الصغيرة… تحت السيطرة.</p>
+            <p class="product-problem"><strong>المشكلة:</strong> مئات الأصناف المتشابهة بأسعار مختلفة، وتسعير يدوي يتغيّر كل أسبوع، وقطع صغيرة تخرج دون أن تُسجَّل.</p>
+          </header>
+
+          <div class="product-visual">
+            <div class="mock mock-phone">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <div class="ph-search">
+                  <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></svg>
+                  امسح الباركود أو ابحث…
+                </div>
+                <div class="scanner" aria-hidden="true">
+                  <span class="barcode"></span>
+                  <span class="scan-line"></span>
+                </div>
+                <div class="item-card">
+                  <small class="crumbs">المطبخ › أدوات التقطيع</small>
+                  <strong>طقم سكاكين ستانلس · 6 قطع</strong>
+                  <code dir="ltr">2041 5530 0187</code>
+                  <div class="units">
+                    <span class="is-on">قطعة</span><span>علبة (6)</span><span>كرتونة (24)</span>
+                  </div>
+                  <div class="stock-row"><span>المتوفر</span><b>24 قطعة</b></div>
+                </div>
+                <div class="cats">
+                  <span>مطبخ</span><span>كهربائيات</span><span>تنظيف</span><span>عُدد</span><span>إنارة</span>
+                </div>
+                <em class="ph-label">معاينة توضيحية</em>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-body">
+            <ul class="features">
+              <li>تصنيفات متعددة المستويات لآلاف الأصناف (مطبخ، كهربائيات، عُدد…)</li>
+              <li>قراءة الباركود بالماسح أو بكاميرا الموبايل</li>
+              <li>طباعة ملصقات باركود للأصناف التي لا تحمل باركود</li>
+              <li>وحدات متعددة للصنف الواحد: قطعة، علبة، كرتونة</li>
+              <li>تعديل الأسعار جماعياً حسب التصنيف أو المورّد</li>
+              <li>جرد سريع بالباركود وكشف الفروقات فوراً</li>
+            </ul>
+            <p class="fit"><span>مناسب لـ:</span> محلات الأدوات المنزلية · الخردوات والعُدد · الكهربائيات</p>
+            <a class="btn btn-gold" href="https://wa.me/963985414993" data-wa="مرحباً كايروس 👋 أرغب بطلب نسخة تجريبية (Demo) لنظام إدارة مخزون القطع والأدوات المنزلية." target="_blank" rel="noopener">
+              <span>اطلب Demo لنظام الأدوات المنزلية</span>
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 5l-7 7 7 7" /></svg>
+            </a>
+          </div>
+        </article>
+
+        <div class="custom-cta" data-reveal>
+          <div>
+            <h3>نشاطك مختلف؟</h3>
+            <p>نبني لك نظاماً أو تطبيقاً خاصاً على مقاس سير عملك، من الفكرة حتى التشغيل.</p>
+          </div>
+          <a class="btn btn-outline" href="https://wa.me/963985414993" data-wa="مرحباً كايروس 👋 لدي فكرة نظام أو تطبيق خاص وأرغب بمناقشتها معكم." target="_blank" rel="noopener">ناقش فكرتك معنا</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== من نحن ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-num">02</span>من نحن</span>
+          <h2 class="section-title">لماذا <span class="gold-text">كايروس</span>؟</h2>
+          <p class="section-lead">لأننا نفهم الوقت. كل مشروع رقمي له توقيته المثالي؛ وفي كايروس لا نبرمج فقط، بل نغتنم لحظة الذروة لإمكانياتك الحقيقية، ونجعل توقيت نجاحك الآن.</p>
+        </div>
+
+        <div class="about-grid">
+          <figure class="about-banner" data-reveal>
+            <img src="images/brand/kairos-banner-760.webp" srcset="images/brand/kairos-banner-760.webp 760w, images/brand/kairos-banner-1280.webp 1280w" sizes="(min-width: 1000px) 560px, 100vw" width="1280" height="698" loading="lazy" decoding="async" alt="كايروس: اللحظة المناسبة لنمو أعمالك الرقمي" />
+          </figure>
+
+          <div class="card about-card" data-reveal>
+            <p class="about-word"><span class="gold-text">«كايروس»</span> كلمة يونانية تعني <strong>اللحظة المناسبة</strong>، وهذا ما نبنيه لعملائنا: أنظمة تصل في وقتها وتعمل من يومها الأول.</p>
+            <p>تأسست كايروس على <mark>خبرة برمجية تتجاوز 5 سنوات</mark> في تطوير الأنظمة الإدارية والتجارية، وتطبيقات الويب والموبايل المتكاملة <bdi class="en" dir="ltr">(Full-Stack Solutions)</bdi>. يتولّى فريقنا مشروعك كاملاً: من تحليل سير العمل وتصميم قاعدة البيانات، إلى لوحة التحكم والتطبيق، ثم النشر على السيرفر والمتابعة بعد التسليم.</p>
+            <ul class="checks">
+              <li>فريق واحد من الفكرة حتى السيرفر</li>
+              <li>واجهات عربية أولاً، ومتعددة اللغات عند الحاجة</li>
+              <li>أنظمة تعمل على الكمبيوتر والموبايل</li>
+              <li>متابعة ودعم بعد التسليم</li>
+            </ul>
+          </div>
+        </div>
+
+        <ul class="services">
+          <li class="card service" data-reveal>
+            <span class="card-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l9-5 9 5v12M7 21v-7h10v7" /></svg></span>
+            <h3>الأنظمة الإدارية والتجارية</h3>
+            <p>مخزون ومستودعات ونقاط بيع ومحاسبة، مصمّمة على سير عملك لا العكس.</p>
+          </li>
+          <li class="card service" data-reveal>
+            <span class="card-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18M9 21V9" /></svg></span>
+            <h3>منصات ولوحات تحكم الويب</h3>
+            <p>منصات Laravel بأدوار وصلاحيات وتقارير، وواجهات API جاهزة للربط.</p>
+          </li>
+          <li class="card service" data-reveal>
+            <span class="card-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5" /><path d="M11 18h2" /></svg></span>
+            <h3>تطبيقات الموبايل وسطح المكتب</h3>
+            <p>تطبيقات Flutter لأندرويد وiOS وسطح المكتب، تعمل دون إنترنت عند الحاجة.</p>
+          </li>
+          <li class="card service" data-reveal>
+            <span class="card-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2" /><rect x="3" y="13" width="18" height="7" rx="2" /><path d="M7 7.5h.01M7 16.5h.01" /></svg></span>
+            <h3>الاستضافة والنشر والدعم</h3>
+            <p>إعداد سيرفرات Linux VPS، ونشر أنظمتك ومتابعتها بعد الإطلاق.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== أعمالنا ===================== -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-num">03</span>أعمالنا</span>
+          <h2 class="section-title">أعمال <span class="gold-text">منجزة ومسلّمة</span></h2>
+          <p class="section-lead">منصات بنيناها لعملائنا، ودراسات حالة تختصر كل مشروع في ثلاث خطوات: المشكلة، الحل، النتيجة.</p>
+        </div>
+
+        <div class="showcase">
+          <article class="show-card" data-reveal>
+            <button class="browser" type="button" data-lightbox="images/work/parts-hub-1350.webp" data-caption="Parts Hub · لوحة تحكم منصة مناقصات قطع السيارات" aria-label="تكبير صورة لوحة تحكم Parts Hub">
+              <span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">Parts Hub · لوحة التحكم</span></span>
+              <img src="images/work/parts-hub-720.webp" srcset="images/work/parts-hub-720.webp 720w, images/work/parts-hub-1350.webp 1350w" sizes="(min-width: 1000px) 600px, 100vw" width="1350" height="640" loading="lazy" decoding="async" alt="لوحة تحكم Parts Hub تعرض أعداد التجار والعملاء والورش والمنتجات والمناقصات والطلبات" />
+              <span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" /></svg></span>
+            </button>
+            <div class="show-body">
+              <span class="pc-type t-web">منصة ويب + تطبيق موبايل</span>
+              <h3>Parts Hub · منصة مناقصات قطع السيارات</h3>
+              <p>منصة محايدة تربط الزبائن بتجار قطع السيارات والورش عبر نظام مناقصات، مع لوحة تحكم متعددة اللغات تتابع التجار والعملاء والطلبات والمبيعات لحظياً.</p>
+              <ul class="ticks">
+                <li>لوحة تحكم بثلاث لغات: العربية والإنجليزية والألمانية</li>
+                <li>إشعارات لحظية عبر Firebase</li>
+                <li>صلاحيات قائمة على الأدوار ونظام بنرات</li>
+                <li>متوافقة مع GDPR وجاهزة للنشر على المتاجر</li>
+              </ul>
+              <ul class="pc-tech"><li>Laravel</li><li>PHP</li><li>Firebase</li><li>Flutter API</li><li>Linux VPS</li></ul>
+            </div>
+          </article>
+
+          <article class="show-card" data-reveal>
+            <button class="browser" type="button" data-lightbox="images/work/ammar-plus-1350.webp" data-caption="عمّار بلس · «الموقع الحي» مجسّم تفاعلي للمشاريع" aria-label="تكبير صورة منصة عمّار بلس">
+              <span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">عمّار بلس · الموقع الحي</span></span>
+              <img src="images/work/ammar-plus-720.webp" srcset="images/work/ammar-plus-720.webp 720w, images/work/ammar-plus-1350.webp 1350w" sizes="(min-width: 1000px) 600px, 100vw" width="1350" height="643" loading="lazy" decoding="async" alt="منصة عمّار بلس: مجسّم معماري تفاعلي يعرض المشاريع ونسب إنجازها مع قائمة أقسام المنصة" />
+              <span class="zoom" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" /></svg></span>
+            </button>
+            <div class="show-body">
+              <span class="pc-type t-web">منصة ويب</span>
+              <h3>عمّار بلس · سوق مواد البناء والمناقصات</h3>
+              <p>منصة تجمع مواد البناء والموردين والمقاولين والشاحنات والمناقصات في مكان واحد، مع «الموقع الحي»: مجسّم معماري تفاعلي تُبنى فيه المشاريع بنسبة إنجازها.</p>
+              <ul class="ticks">
+                <li>سوق لمواد البناء والموردين والطلبات</li>
+                <li>مناقصات ومقاولون وإدارة الشاحنات والمعدات</li>
+                <li>المالية والعمولات والبلاغات</li>
+                <li>نسبة الإنجاز والميزانية لكل مشروع على المجسّم</li>
+              </ul>
+              <ul class="pc-tech"><li>JavaScript</li><li>SVG</li><li>Web Animations</li><li>لوحة تحكم</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="cases-head" data-reveal>
+          <h3 class="cases-title">دراسات حالة</h3>
+          <div class="filters" id="caseFilters" role="group" aria-label="تصفية دراسات الحالة">
+            <span class="filter-indicator" aria-hidden="true"></span>
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">الكل <span class="count">7</span></button>
+            <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">الويب <span class="count">3</span></button>
+            <button class="filter-btn" type="button" data-filter="mobile" aria-pressed="false">الموبايل <span class="count">3</span></button>
+            <button class="filter-btn" type="button" data-filter="desktop" aria-pressed="false">سطح المكتب <span class="count">1</span></button>
+          </div>
+          <p class="filter-result" id="filterResult" aria-live="polite"></p>
+        </div>
+
+        <div class="cases">
+          <article class="card case" data-category="web mobile" data-reveal>
+            <header class="case-head">
+              <span class="case-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6" /><circle cx="10" cy="20.5" r="1" /><circle cx="17" cy="20.5" r="1" /></svg></span>
+              <div>
+                <span class="pc-type t-web">متجر إلكتروني + تطبيق</span>
+                <h3>متجر عيلتنا للبقالة</h3>
+              </div>
+            </header>
+            <dl class="psr">
+              <div><dt class="p">المشكلة</dt><dd>بقالة تريد البيع عبر الموبايل، وتحتاج إدارة المنتجات والطلبات والدفع من مكان واحد.</dd></div>
+              <div><dt class="s">الحل</dt><dd>لوحة تحكم متكاملة على Bagisto (Laravel) مربوطة بالتطبيق: نقاط ولاء، بنرات، تتبّع الطلبات، ودفع عبر IBAN وPayPal.</dd></div>
+              <div><dt class="r">النتيجة</dt><dd>متجر يعمل على الموبايل بإشعارات لحظية، متوافق مع GDPR وجاهز للنشر على المتاجر.</dd></div>
+            </dl>
+            <ul class="pc-tech"><li>Laravel</li><li>Bagisto</li><li>Firebase</li><li>PayPal</li><li>Linux VPS</li></ul>
+          </article>
+
+          <article class="card case" data-category="web" data-reveal>
+            <header class="case-head">
+              <span class="case-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z" /><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6" /></svg></span>
+              <div>
+                <span class="pc-type t-web">منصة تعليمية</span>
+                <h3>منصة Bayah School التعليمية</h3>
+              </div>
+            </header>
+            <dl class="psr">
+              <div><dt class="p">المشكلة</dt><dd>مدرسة في الإمارات تحتاج منصة تحفّز الطلاب على التفاعل وتقيس نشاطهم بدقة.</dd></div>
+              <div><dt class="s">الحل</dt><dd>منصة Laravel باختبارات قصيرة ونظام نقاط ولوحة متصدرين، مع رفع فيديوهات وبودكاست وملفات PDF.</dd></div>
+              <div><dt class="r">النتيجة</dt><dd>نشاط الطلاب أصبح قابلاً للقياس بالنقاط والمتصدرين، والمحتوى التعليمي في مكان واحد.</dd></div>
+            </dl>
+            <ul class="pc-tech"><li>Laravel</li><li>PHP</li><li>JavaScript</li><li>VPS</li></ul>
+          </article>
+
+          <article class="card case" data-category="web" data-reveal>
+            <header class="case-head">
+              <span class="case-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5z" /><path d="M3 8v8l9 5 9-5V8M12 13v8" /></svg></span>
+              <div>
+                <span class="pc-type t-web">أداة ويب</span>
+                <h3>حاسبة الصناديق التركية</h3>
+              </div>
+            </header>
+            <dl class="psr">
+              <div><dt class="p">المشكلة</dt><dd>حساب تكلفة الصناديق يدوياً من الأبعاد يستهلك الوقت ويحتمل الخطأ.</dd></div>
+              <div><dt class="s">الحل</dt><dd>أداة ويب متجاوبة تكفيها الأبعاد لتحسب التكلفة.</dd></div>
+              <div><dt class="r">النتيجة</dt><dd>نتائج فورية ودقيقة من أي جهاز.</dd></div>
+            </dl>
+            <ul class="pc-tech"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+
+          <article class="card case" data-category="mobile" data-reveal>
+            <header class="case-head">
+              <span class="case-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3.5" /><path d="M2.5 20c.8-3.4 3.4-5.5 6.5-5.5s5.7 2.1 6.5 5.5M16 3.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.8.7 3 2.6 3.5 5.2" /></svg></span>
+              <div>
+                <span class="pc-type t-mobile">تطبيق Flutter</span>
+                <h3>تطبيق أجور العمال</h3>
+              </div>
+            </header>
+            <dl class="psr">
+              <div><dt class="p">المشكلة</dt><dd>دفاتر ورقية لحضور العمال وأجورهم، بعملات مختلفة.</dd></div>
+              <div><dt class="s">الحل</dt><dd>تطبيق يعمل دون إنترنت: تسجيل الحضور بنقرة، وحساب الأجور بعملات متعددة.</dd></div>
+              <div><dt class="r">النتيجة</dt><dd>حضور وأجور محسوبة تلقائياً، وبحث سريع، وبيانات محفوظة على الجهاز.</dd></div>
+            </dl>
+            <ul class="pc-tech"><li>Flutter</li><li>Dart</li><li>Offline</li></ul>
+          </article>
+
+          <article class="card case" data-category="mobile" data-reveal>
+            <header class="case-head">
+              <span class="case-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M6 21h12M5 7h14M5 7l-3 7a3 3 0 0 0 6 0L5 7zM19 7l-3 7a3 3 0 0 0 6 0l-3-7z" /></svg></span>
+              <div>
+                <span class="pc-type t-mobile">تطبيق Flutter</span>
+                <h3>محاسب سوق الهال</h3>
+              </div>
+            </header>
+            <dl class="psr">
+              <div><dt class="p">المشكلة</dt><dd>سوق الجملة مزدحم، والإدخال البطيء يعني أخطاء وخسائر.</dd></div>
+              <div><dt class="s">الحل</dt><dd>تطبيق محاسبي بواجهة مضغوطة تعرض كل شيء في شاشة واحدة، مع فهرس بحث وتخزين دون إنترنت.</dd></div>
+              <div><dt class="r">النتيجة</dt><dd>إدخال أسرع في بيئة العمل المزدحمة، وتقارير تُصدَّر إلى PDF.</dd></div>
+            </dl>
+            <ul class="pc-tech"><li>Flutter</li><li>Dart</li><li>JSON</li><li>PDF</li></ul>
+          </article>
+
+          <article class="card case" data-category="mobile" data-reveal>
+            <header class="case-head">
+              <span class="case-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6V3zM6 3v18M10 8h5M10 12h5" /></svg></span>
+              <div>
+                <span class="pc-type t-mobile">تطبيق Flutter</span>
+                <h3>مدير ديون المحل</h3>
+              </div>
+            </header>
+            <dl class="psr">
+              <div><dt class="p">المشكلة</dt><dd>دفتر الديون الورقي يضيع، ويصعب جمع حساباته.</dd></div>
+              <div><dt class="s">الحل</dt><dd>تطبيق يتتبّع ديون كل زبون ويحلّل ميزانية المحل، مع نسخ احتياطي ونقل البيانات.</dd></div>
+              <div><dt class="r">النتيجة</dt><dd>فاتورة PDF خلال ثانيتين، وحسابات منظّمة بدل الدفتر.</dd></div>
+            </dl>
+            <ul class="pc-tech"><li>Flutter</li><li>Dart</li><li>JSON</li><li>PDF</li></ul>
+          </article>
+
+          <article class="card case" data-category="desktop" data-reveal>
+            <header class="case-head">
+              <span class="case-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2" /><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10" /></svg></span>
+              <div>
+                <span class="pc-type t-desktop">سطح المكتب</span>
+                <h3>التطبيق المحاسبي لتجارة البضائع</h3>
+              </div>
+            </header>
+            <dl class="psr">
+              <div><dt class="p">المشكلة</dt><dd>تاجر بضائع يحتاج إدخالاً سريعاً جداً، والتنقل بالماوس يبطئه.</dd></div>
+              <div><dt class="s">الحل</dt><dd>تطبيق محاسبة Flutter Desktop يعمل بالكامل من لوحة المفاتيح، بتخزين يدعم أجهزة متعددة.</dd></div>
+              <div><dt class="r">النتيجة</dt><dd>إدخال دون ماوس، وفواتير تُصدَّر إلى PDF، مع نسخ احتياطي.</dd></div>
+            </dl>
+            <ul class="pc-tech"><li>Flutter Desktop</li><li>Dart</li><li>PDF</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== التقنيات ===================== -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-num">04</span>التقنيات</span>
+          <h2 class="section-title">تقنيات <span class="gold-text">نبني بها أنظمتنا</span></h2>
+          <p class="section-lead">أدوات مُجرّبة في بيئات الإنتاج، نختارها لسرعتها واستقرارها وسهولة توسّعها مع نمو عملك.</p>
+        </div>
+
+        <div class="stack">
+          <div class="card stack-group" data-reveal>
+            <h3>الباك إند ولوحات التحكم</h3>
+            <ul class="tiles">
+              <li class="tile"><span class="mono m-red">Lv</span>Laravel</li>
+              <li class="tile"><span class="mono m-violet">PHP</span>PHP</li>
+              <li class="tile"><span class="mono m-cyan">API</span>REST API</li>
+              <li class="tile"><span class="mono m-gold">Bg</span>Bagisto</li>
+            </ul>
+          </div>
+          <div class="card stack-group" data-reveal>
+            <h3>الموبايل وسطح المكتب</h3>
+            <ul class="tiles">
+              <li class="tile"><span class="mono m-cyan">Fl</span>Flutter</li>
+              <li class="tile"><span class="mono m-blue">Dt</span>Dart</li>
+              <li class="tile"><span class="mono m-gold">Fb</span>Firebase</li>
+              <li class="tile"><span class="mono m-green">Off</span>Offline Storage</li>
+            </ul>
+          </div>
+          <div class="card stack-group" data-reveal>
+            <h3>قواعد البيانات</h3>
+            <ul class="tiles">
+              <li class="tile"><span class="mono m-blue">My</span>MySQL</li>
+              <li class="tile"><span class="mono m-cyan">SQ</span>SQLite</li>
+            </ul>
+          </div>
+          <div class="card stack-group" data-reveal>
+            <h3>الواجهات</h3>
+            <ul class="tiles">
+              <li class="tile"><span class="mono m-gold">JS</span>JavaScript</li>
+              <li class="tile"><span class="mono m-red">H5</span>HTML5</li>
+              <li class="tile"><span class="mono m-blue">C3</span>CSS3</li>
+              <li class="tile"><span class="mono m-violet">SVG</span>SVG</li>
+            </ul>
+          </div>
+          <div class="card stack-group span-2" data-reveal>
+            <h3>النشر والأدوات</h3>
+            <ul class="tiles">
+              <li class="tile"><span class="mono m-green">VPS</span>Linux VPS</li>
+              <li class="tile"><span class="mono m-red">Git</span>Git &amp; GitHub</li>
+              <li class="tile"><span class="mono m-gold">PM</span>Postman</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== منهجيتنا ===================== -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-num">05</span>منهجيتنا</span>
+          <h2 class="section-title">من الفكرة إلى <span class="gold-text">التشغيل</span></h2>
+          <p class="section-lead">أربع مراحل واضحة، حتى تعرف دائماً أين وصل مشروعك.</p>
+        </div>
+
+        <ol class="process">
+          <li class="card step" data-reveal>
+            <span class="step-num">01</span>
+            <h3>نفهم عملك</h3>
+            <p>نجلس معك لنفهم سير العمل والمستخدمين والصلاحيات، ونحدّد أين يحدث الهدر اليوم.</p>
+          </li>
+          <li class="card step" data-reveal>
+            <span class="step-num">02</span>
+            <h3>نصمّم الحل</h3>
+            <p>نهيكل قاعدة البيانات والشاشات والتقارير بما يناسب حجم عملك ويتوسّع معه.</p>
+          </li>
+          <li class="card step" data-reveal>
+            <span class="step-num">03</span>
+            <h3>نطوّر ونجرّب</h3>
+            <p>نبني النظام ونربطه بالتطبيقات والإشعارات، ونجرّبه معك على بيانات حقيقية.</p>
+          </li>
+          <li class="card step" data-reveal>
+            <span class="step-num">04</span>
+            <h3>ننشر ونتابع</h3>
+            <p>نُطلق النظام على السيرفر، ونبقى معك بالمتابعة والدعم بعد التسليم.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== تواصل ===================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow"><span class="eyebrow-num">06</span>تواصل معنا</span>
+          <h2 class="section-title">جاهز ترى النظام <span class="gold-text">على أرض عملك؟</span></h2>
+          <p class="section-lead">اطلب نسخة تجريبية (Demo) أو استشارة لنظامك الخاص. تواصل معنا مباشرة عبر واتساب.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-side" data-reveal>
+            <div class="wa-card">
+              <span class="wa-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.5A8.4 8.4 0 1 1 20.5 11.6z" /><path d="M9.2 8.4c.3-.3.7-.3.9 0l.9 1.3c.2.3.1.6-.1.9l-.4.4a5.6 5.6 0 0 0 2.5 2.5l.4-.4c.3-.2.6-.3.9-.1l1.3.9c.3.2.3.6 0 .9l-.5.5c-.6.6-1.6.8-2.4.4a8.2 8.2 0 0 1-3.9-3.9c-.4-.8-.2-1.8.4-2.4z" /></svg></span>
+              <span class="wa-label">واتساب كايروس</span>
+              <a class="wa-number" href="https://wa.me/963985414993" target="_blank" rel="noopener" dir="ltr">0985414993</a>
+              <div class="wa-actions">
+                <a class="btn btn-wa" href="https://wa.me/963985414993" data-wa="مرحباً كايروس 👋" target="_blank" rel="noopener">افتح المحادثة</a>
+                <button class="btn btn-ghost" type="button" data-copy="0985414993" data-copy-label="الرقم">
+                  <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg>
+                  نسخ الرقم
+                </button>
+              </div>
+            </div>
+
+            <div class="channel">
+              <span class="card-icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></svg></span>
+              <div>
+                <span class="channel-label">الموقع</span>
+                <span class="channel-value">دمشق، سوريا · نخدم عملاءنا عن بُعد</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="card form-card" id="demoForm" novalidate data-reveal>
+            <h3 class="form-title">اطلب Demo خلال دقيقة</h3>
+            <p class="form-sub">املأ الحقول، وسنستقبل طلبك جاهزاً على واتساب.</p>
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">الاسم</label>
+                <input type="text" id="f-name" name="name" required placeholder="اسمك الكريم" autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="f-biz">نشاطك التجاري <small>(اختياري)</small></label>
+                <input type="text" id="f-biz" name="business" placeholder="مثال: محل ألبسة في دمشق" autocomplete="organization" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-system">النظام المطلوب</label>
+              <select id="f-system" name="system">
+                <option>نظام إدارة المستودعات المتكامل</option>
+                <option>نظام إدارة مخزون ومحلات الألبسة</option>
+                <option>نظام إدارة مخزون القطع والأدوات المنزلية</option>
+                <option>نظام أو تطبيق خاص</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-notes">ملاحظات <small>(اختياري)</small></label>
+              <textarea id="f-notes" name="notes" rows="3" placeholder="عدد الفروع، عدد الأصناف تقريباً، أو أي تفاصيل تهمّك…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-lg btn-block">
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.5A8.4 8.4 0 1 1 20.5 11.6z" /></svg>
+              <span>أرسل الطلب عبر واتساب</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== التذييل ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#hero" class="footer-brand" aria-label="كايروس | Kairos — العودة للأعلى">
+          <img src="images/brand/kairos-logo-320.webp" width="320" height="149" loading="lazy" alt="كايروس" />
+          <span>اللحظة المناسبة لنمو أعمالك الرقمي</span>
+        </a>
+        <nav class="footer-links" aria-label="روابط التذييل">
+          <a href="#systems">أنظمتنا</a>
+          <a href="#about">من نحن</a>
+          <a href="#work">أعمالنا</a>
+          <a href="#stack">التقنيات</a>
+          <a href="#contact">تواصل</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> كايروس | Kairos. جميع الحقوق محفوظة.</span>
+        <a href="https://wa.me/963985414993" target="_blank" rel="noopener" dir="ltr">WhatsApp · 0985414993</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- زر واتساب العائم (الشاشات الكبيرة) -->
+  <a class="wa-fab" href="https://wa.me/963985414993" data-wa="مرحباً كايروس 👋 لدي استفسار عن أنظمتكم." target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب">
+    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.5A8.4 8.4 0 1 1 20.5 11.6z" /><path d="M9.2 8.4c.3-.3.7-.3.9 0l.9 1.3c.2.3.1.6-.1.9l-.4.4a5.6 5.6 0 0 0 2.5 2.5l.4-.4c.3-.2.6-.3.9-.1l1.3.9c.3.2.3.6 0 .9l-.5.5c-.6.6-1.6.8-2.4.4a8.2 8.2 0 0 1-3.9-3.9c-.4-.8-.2-1.8.4-2.4z" /></svg>
+  </a>
+
+  <button class="to-top" id="toTop" type="button" aria-label="العودة للأعلى">
+    <svg class="ring" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" /></svg>
+    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+  </button>
+
+  <!-- عارض الصور -->
+  <dialog class="lightbox" id="lightbox" aria-label="عرض الصورة بحجم كامل">
+    <button class="lightbox-close" type="button" data-close aria-label="إغلاق">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+    </button>
+    <img id="lightboxImg" src="data:," alt="" />
+    <p id="lightboxCaption"></p>
+  </dialog>
+
+  <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
